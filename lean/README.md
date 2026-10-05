@@ -1,6 +1,6 @@
 # Lean formalization of carmichael.tex
 
-A Lean 4 / Mathlib formalization of *"A deterministic quasi-polylogarithmic
+A Lean 4 / Mathlib formalization of *"A deterministic quasipolynomial-time
 algorithm for constructing Carmichael numbers"* (`../carmichael.tex`). The
 headline theorem is unconditional (no hypotheses beyond Lean's three standard
 axioms) and is stated in Mathlib's Turing-machine model: an explicit

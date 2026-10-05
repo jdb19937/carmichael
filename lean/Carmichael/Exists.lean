@@ -1,6 +1,6 @@
 /-
 Route Z, the splice: Mickey's theorem — Carmichael numbers are findable in
-quasipolylogarithmic time — with NO hypotheses.
+quasipolynomial time — with NO hypotheses.
 
 `assumptionsWeak_of_logged` packages `pigeonhole_21'` (AGP Theorem 3.1 at
 `B = 21/100`, `Carmichael/BMembership21.lean`) into the weak main theorem's

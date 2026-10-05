@@ -5,7 +5,7 @@ $[ set.mm-repo/set.mm $]
 
 $(
 ###############################################################################
-        CARMICHAEL NUMBERS: A DETERMINISTIC QUASI-POLYLOGARITHMIC CONSTRUCTION
+        CARMICHAEL NUMBERS: A DETERMINISTIC QUASIPOLYNOMIAL-TIME CONSTRUCTION
 ###############################################################################
 
   Formalization of carmichael.tex (Dan Brown), on top of set.mm.

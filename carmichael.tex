@@ -31,7 +31,7 @@
 
 \begin{document}
 
-\title[Constructing Carmichael numbers deterministically]{A deterministic quasi-polylogarithmic algorithm\\ for constructing Carmichael numbers}
+\title[Constructing Carmichael numbers deterministically]{A deterministic quasipolynomial-time algorithm\\ for constructing Carmichael numbers}
 
 \author{Dan Brown$^*$}
 \email{jdb1729@gmail.com}
@@ -44,14 +44,16 @@
 We describe a deterministic algorithm that, given a large integer $n$,
 outputs a Carmichael number $m \in (n, n^{1+o(1)}]$ together with its
 complete prime factorization, in time
-$\exp\bigl(O(\llog n \cdot \lllog n)\bigr) = (\log n)^{O(\lllog n)}$.
+$\exp\bigl(O(\llog n \cdot \lllog n)\bigr) = (\log n)^{O(\lllog n)}$,
+quasipolynomial in the bit length of $n$.
 The correctness proof uses no unproved hypothesis and no randomness. By
 contrast, the fastest known deterministic algorithm producing a proven
 prime greater than $n$ takes time $n^{1/2+o(1)}$. The construction
 assembles effective results of Alford, Granville and Pomerance with a
 subset-product search carried out by dynamic programming over the group
-$(\Z/L\Z)^\times$ for a highly composite modulus $L$ of quasi-polylogarithmic
-size. The output certificate is verifiable in polylogarithmic time.
+$(\Z/L\Z)^\times$ for a highly composite modulus $L$ of size
+$(\log n)^{O(\lllog n)}$. The output certificate is verifiable in
+polynomial time.
 \end{abstract}
 
 \maketitle
@@ -60,7 +62,7 @@ size. The output certificate is verifiable in polylogarithmic time.
 
 Given $n$, how quickly can one produce, with proof, a number larger than
 $n$ of a prescribed multiplicative type? For primes this is a well-known
-open problem: a random search succeeds in expected polylogarithmic time,
+open problem: a random search succeeds in expected polynomial time,
 but the best deterministic bound is $n^{1/2+o(1)}$, obtained by binary
 search against the prime counting function computed by the analytic
 method of Lagarias and Odlyzko \cite{LO}; see the Polymath project
@@ -89,14 +91,15 @@ $m$ is a Carmichael number, and the running time is
 \exp\bigl(O(\llog n \cdot \lllog n)\bigr).
 \]
 The factorization constitutes a certificate of the Carmichael property
-verifiable in deterministic polylogarithmic time.
+verifiable in deterministic polynomial time.
 \end{theoremA}
 
-To read the time bound: the input has $\log n$ bits, so a
-polylogarithmic-time algorithm (the ideal) would run in time
-$(\log n)^{O(1)}$. Our bound exceeds that by only a factor of $\lllog n$
-in the exponent, and it is smaller than $\exp((\log n)^{c})$ for every $c>0$ ---
-in particular smaller than any fixed positive power of $n$. We are not
+To read the time bound: running times are measured in the bit length
+$N \asymp \log n$ of the input, and the bound is $N^{O(\log\log N)}$,
+quasipolynomial in $N$. A polynomial-time algorithm (the ideal) would run
+in time $N^{O(1)}$. Our bound exceeds that by only a factor of
+$\log\log N$ in the exponent, and it is smaller than $\exp(N^{c})$ for
+every $c>0$ --- in particular smaller than any fixed positive power of $n$. We are not
 aware of any previously published deterministic time bound, at
 any subexponential level, for producing a Carmichael number beyond a
 given bound.
@@ -202,7 +205,7 @@ polynomial in $N$.
 The time bound of the Theorem absorbs
 $\sqrt{x} = e^{O(\ell_2 \ell_3)}$, so trial division could replace
 Lemma~\ref{lem:aks} throughout the construction; the certificate's
-polylogarithmic-time verification is its only essential use.
+polynomial-time verification is its only essential use.
 
 \section{The algorithm}
 \label{sec:algo}
@@ -404,7 +407,7 @@ have not carried this out.
 
 \begin{remark}[Comparison with primes]
 Producing a proven prime exceeding $n$ in deterministic
-polylogarithmic time is open even under the Riemann Hypothesis, and the
+polynomial time is open even under the Riemann Hypothesis, and the
 record $n^{1/2+o(1)}$ \cite{LO, Pol} has stood since 1987. The theorem
 separates the two construction problems: the Carmichael property is a
 conjunction of conditions on small prime factors, verifiable and
@@ -486,7 +489,7 @@ Lemma~\ref{lem:pigeon} at $B = 21/100$ in place of $2/5$ (any
 $B \ge 1/5$ serves, since every divisor of $L = x^{1/5}$ is at most
 $x^{B}$), so the scan bound becomes $k \le x^{79/100}$.
 And every primality test, including the certificate check of step 5, is
-trial division, which the time bound absorbs; the polylogarithmic
+trial division, which the time bound absorbs; the polynomial-time
 verification of the certificate rests on Lemma~\ref{lem:aks} and is not
 formalized. The constants $C_1$ and $E$ enter the machine through the
 axiom of choice, so ``computable in principle'' is a claim about the

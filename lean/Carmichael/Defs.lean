@@ -1,5 +1,5 @@
 /-
-Definitions for "A deterministic quasi-polylogarithmic algorithm for
+Definitions for "A deterministic quasipolynomial-time algorithm for
 constructing Carmichael numbers" (carmichael.tex).
 
 This file defines the objects of Sections 1 and 3 of the paper: the iterated

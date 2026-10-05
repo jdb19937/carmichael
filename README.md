@@ -1,2 +1,2 @@
 # carmichael
-finding carmichael numbers in quasi-polylogarithmic time
+finding carmichael numbers in quasipolynomial time

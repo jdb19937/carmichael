@@ -1,7 +1,7 @@
 """Deterministic construction of certified Carmichael numbers.
 
 Companion implementation for:
-  D. Brown, "A deterministic quasi-polylogarithmic algorithm for
+  D. Brown, "A deterministic quasipolynomial-time algorithm for
   constructing Carmichael numbers" (2026).
 
 Usage:
